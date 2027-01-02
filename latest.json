@@ -1,13 +1,13 @@
 {
   "geoip_size": 238793,
-  "geosite_size": 2470400,
+  "geosite_size": 2470416,
   "cn_ipv4_ranges": 8010,
   "cn_ipv4_addresses": 351976119,
   "cn_domains": 6990,
   "google_domains": 988,
   "geosite_categories": 1572,
   "upstream": {
-    "geosite": "20270101043415",
+    "geosite": "20270102015221",
     "geoip": "202612300344"
   }
 }
